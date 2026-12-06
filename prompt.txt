@@ -1,0 +1,1 @@
+Best One Line of Python: write one surprising, clever, genuinely useful line of Python to /output/entry.txt — a whole threaded HTTP server in a single expression.
